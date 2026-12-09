@@ -1,4 +1,4 @@
-# Translator
+# JiveTalk
 
 A funny translator. Pick who's talking and who's listening, and it rewrites what you typed in the
 listener's voice, then reads it aloud.

@@ -1,4 +1,4 @@
-# Translator
+# JiveTalk
 
 ## The project's docs
 
