@@ -24,5 +24,5 @@ None yet. When the rewrite and voice steps are built, their AI and speech connec
 ## Decisions in force
 
 - The public name is JiveTalk, at jivetalk.com (Jack bought the domain on 2026-12-09). jivetalker.com is listed for sale
-  on BrandBucket. jivetalk.net is a live Squarespace site titled "JiveTalk" whose content hasn't been looked at; it is
-  checked before launch, and a live product there would need a decision on the name.
+  on BrandBucket. jivetalk.net is Bryce Monroe's personal pop-culture blog titled "JiveTalk" (last post 2022-04-02;
+  Facebook and Instagram "hiptothejivetalk"), not a product, so it doesn't block the name.

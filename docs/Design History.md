@@ -3,6 +3,22 @@
 Every change to `docs/Design.md`, newest first, written by the pre-commit hook (`project-docs`). For people only:
 Claude does not load this file. What the design says now is in `docs/Design.md`.
 
+## 2026-12-09 10:09 AM AZ: Jack Biltis
+<!-- blob: e13c1dba986f43f426ef4c2dd50a65903f482c9c -->
+
+2 line(s) added, 2 removed
+
+<details><summary>The change</summary>
+
+```diff
+-  on BrandBucket. jivetalk.net is a live Squarespace site titled "JiveTalk" whose content hasn't been looked at; it is
+-  checked before launch, and a live product there would need a decision on the name.
++  on BrandBucket. jivetalk.net is Bryce Monroe's personal pop-culture blog titled "JiveTalk" (last post 2022-04-02;
++  Facebook and Instagram "hiptothejivetalk"), not a product, so it doesn't block the name.
+```
+
+</details>
+
 ## 2026-12-09 10:08 AM AZ: Jack Biltis
 <!-- blob: 7f8f9961d22081fc49c9a6dc53febaba4ec48b8a -->
 
